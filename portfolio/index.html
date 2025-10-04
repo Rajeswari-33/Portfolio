@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <div class="logo">💻 My Portfolio</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Hi, I'm <span class="highlight">Rajeswari R</span></h1>
+    <p>Creative Web Developer | Designer | Problem Solver</p>
+    <a href="#contact" class="cta-btn">Hire Me</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer with a strong background in designing and building interactive and user-friendly websites. 
+      With a keen eye for design and a love for coding, I enjoy transforming creative ideas into functional digital experiences.
+      My journey in tech started with simple HTML pages and has evolved into crafting complex web applications using modern technologies.
+    </p>
+    <p>
+      Outside of coding, I love exploring new technologies, contributing to open-source projects, and continuously learning to improve my skills.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-circles">
+      <div class="skill-circle">
+        <svg>
+          <circle cx="70" cy="70" r="60"></circle>
+          <circle cx="70" cy="70" r="60" class="html"></circle>
+        </svg>
+        <h3>HTML</h3>
+        <span>95%</span>
+      </div>
+      <div class="skill-circle">
+        <svg>
+          <circle cx="70" cy="70" r="60"></circle>
+          <circle cx="70" cy="70" r="60" class="css"></circle>
+        </svg>
+        <h3>CSS</h3>
+        <span>90%</span>
+      </div>
+      <div class="skill-circle">
+        <svg>
+          <circle cx="70" cy="70" r="60"></circle>
+          <circle cx="70" cy="70" r="60" class="js"></circle>
+        </svg>
+        <h3>JavaScript</h3>
+        <span>85%</span>
+      </div>
+      <div class="skill-circle">
+        <svg>
+          <circle cx="70" cy="70" r="60"></circle>
+          <circle cx="70" cy="70" r="60" class="react"></circle>
+        </svg>
+        <h3>React</h3>
+        <span>80%</span>
+      </div>
+      <div class="skill-circle">
+        <svg>
+          <circle cx="70" cy="70" r="60"></circle>
+          <circle cx="70" cy="70" r="60" class="design"></circle>
+        </svg>
+        <h3>UI/UX</h3>
+        <span>75%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio showcasing skills, projects, and experience.</p>
+      </div>
+      <div class="project-card">
+        <h3>Tic Tac Toe Game</h3>
+        <p>A fun browser-based game built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>Real-time weather updates using API integration and dynamic UI.</p>
+      </div>
+      <div class="project-card">
+        <h3>To-Do App</h3>
+        <p>An interactive to-do list application using local storage to save tasks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
